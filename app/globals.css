@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-mcd-yellow: #FFBC0A;
+  --color-mcd-red: #D82828;
+}
+
+:root {
+  --background: 0 0% 0%;
+  --foreground: 0 0% 100%;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+
+.diagonal-bg {
+  clip-path: polygon(0 0, 100% 10%, 100% 100%, 0 90%);
+}
+
+.text-shadow-premium {
+  text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
